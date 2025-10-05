@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "clojure-mcp": {
+      "command": "/usr/bin/env",
+      "args": ["bash", "-lc", "clojure -X:mcp :port 7888"]
+    }
+  }
+}
